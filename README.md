@@ -1,4 +1,4 @@
 - 👋 "hi"
-- am Robert, a codder ,student and always student
+- Am Robert, a cybersecurity proffessional.
 - 
 - 
